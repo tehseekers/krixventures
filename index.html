@@ -479,6 +479,21 @@
     .btn-primary:hover, .nav-cta:hover, .form-submit:hover { background: var(--gradient) !important; filter: brightness(1.1); }
     .about-image-accent { border-image: var(--gradient) 1; border-radius: 0; }
     .product-info h3::before { background: var(--gradient); }
+
+    /* About: trade-flow panel */
+    .trade-flow { position: relative; overflow: hidden; border-radius: var(--radius); padding: 2.5rem 2.25rem;
+      background: radial-gradient(120% 90% at 100% 0%, rgba(124,92,255,0.35), transparent 55%), radial-gradient(90% 70% at 0% 100%, rgba(45,226,181,0.22), transparent 60%), #0B1026;
+      color: #fff; box-shadow: var(--shadow-hover); }
+    .trade-flow-eyebrow { font-family: var(--font-heading); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 1.75rem; }
+    .trade-steps { list-style: none; position: relative; display: flex; flex-direction: column; gap: 1.6rem; }
+    .trade-steps::before { content: ''; position: absolute; left: 17px; top: 18px; bottom: 18px; width: 2px; background: var(--gradient); opacity: 0.55; }
+    .trade-steps li { position: relative; display: flex; gap: 1.1rem; align-items: flex-start; }
+    .trade-node { flex: 0 0 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 700; font-size: 0.9rem; color: #0B1026; background: var(--gradient); box-shadow: 0 0 0 5px #0B1026; z-index: 1; }
+    .trade-steps h4 { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; margin-bottom: 0.2rem; }
+    .trade-steps p { font-size: 0.9rem; line-height: 1.55; color: rgba(255,255,255,0.72); }
+    .trade-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.12); }
+    .trade-chips span { font-size: 0.75rem; font-weight: 500; padding: 0.3rem 0.75rem; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); }
+    @media (max-width: 600px) { .trade-flow { padding: 2rem 1.5rem; } }
   </style>
 </head>
 <body>
@@ -555,8 +570,16 @@
           </div>
         </div>
         <div class="about-image-container fade-in">
-          <img src="https://images.pexels.com/photos/2760243/pexels-photo-2760243.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Industrial stainless steel warehouse" class="about-image">
-          <div class="about-image-accent"></div>
+          <div class="trade-flow">
+            <p class="trade-flow-eyebrow">How a Krix trade flows</p>
+            <ol class="trade-steps">
+              <li><span class="trade-node">1</span><div><h4>Source</h4><p>Certified mills, matched to your grade, finish and tolerance.</p></div></li>
+              <li><span class="trade-node">2</span><div><h4>Verify</h4><p>Mill test certificates and quality checks before anything ships.</p></div></li>
+              <li><span class="trade-node">3</span><div><h4>Ship</h4><p>Documentation, freight and insurance handled end to end.</p></div></li>
+              <li><span class="trade-node">4</span><div><h4>Deliver</h4><p>On time to your port or plant, with support after delivery.</p></div></li>
+            </ol>
+            <div class="trade-chips"><span>Coils</span><span>Sheets</span><span>Bars</span><span>Pipes</span><span>304 / 316</span><span>430</span><span>Duplex</span></div>
+          </div>
         </div>
       </div>
     </div>

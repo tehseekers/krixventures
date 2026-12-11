@@ -12,15 +12,17 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --color-primary: #1a1a2e;
-      --color-accent: #c9a84c;
-      --color-accent-light: #e8c96a;
-      --color-text: #1a1a2e;
+      --color-primary: #0B1026;
+      --color-accent: #2DE2B5;
+      --color-accent-light: #7CF0D0;
+      --color-violet: #6D4AE8;
+      --gradient: linear-gradient(135deg,#2DE2B5,#7C5CFF);
+      --color-text: #0B1026;
       --color-text-light: #6b7280;
       --color-bg: #ffffff;
-      --color-bg-alt: #f8f7f4;
-      --color-dark: #0f0f1a;
-      --color-dark-card: #1a1a2e;
+      --color-bg-alt: #F4F6FB;
+      --color-dark: #0B1026;
+      --color-dark-card: #141A3A;
       --font-heading: 'Montserrat', sans-serif;
       --font-body: 'Inter', sans-serif;
       --transition: all 0.3s ease;
@@ -48,16 +50,17 @@
       display: flex; align-items: center; justify-content: space-between;
       padding: 0 5%;
       height: 72px;
-      background: rgba(15, 15, 26, 0.92);
+      background: rgba(11, 16, 38, 0.92);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(201,168,76,0.15);
+      border-bottom: 1px solid rgba(45,226,181,0.15);
       transition: var(--transition);
     }
     .header.scrolled {
       height: 64px;
-      background: rgba(15, 15, 26, 0.98);
+      background: rgba(11, 16, 38, 0.98);
     }
-    .header-logo img { height: 40px; width: auto; }
+    .header-logo img { height: 48px; width: auto; display:block; }
+    .footer-logo-img { height: 44px; width: auto; display:block; }
     .header-logo-text {
       font-family: var(--font-heading);
       font-weight: 700;
@@ -102,9 +105,9 @@
     .mobile-nav {
       display: none; flex-direction: column;
       position: fixed; top: 72px; left: 0; right: 0; z-index: 99;
-      background: rgba(15,15,26,0.98);
+      background: rgba(11,16,38,0.98);
       padding: 1.5rem 5%;
-      border-bottom: 1px solid rgba(201,168,76,0.2);
+      border-bottom: 1px solid rgba(45,226,181,0.2);
       gap: 0;
     }
     .mobile-nav.open { display: flex; }
@@ -133,7 +136,7 @@
     .hero.loaded .hero-bg { transform: scale(1); }
     .hero-overlay {
       position: absolute; inset: 0;
-      background: linear-gradient(135deg, rgba(15,15,26,0.88) 0%, rgba(15,15,26,0.65) 60%, rgba(15,15,26,0.4) 100%);
+      background: linear-gradient(135deg, rgba(11,16,38,0.88) 0%, rgba(11,16,38,0.65) 60%, rgba(11,16,38,0.4) 100%);
     }
     .hero-content {
       position: relative; z-index: 2;
@@ -223,7 +226,7 @@
     }
     .about-value-icon {
       width: 36px; height: 36px;
-      background: rgba(201,168,76,0.12);
+      background: rgba(45,226,181,0.12);
       border-radius: 8px;
       display: flex; align-items: center; justify-content: center;
       color: var(--color-accent); flex-shrink: 0;
@@ -248,7 +251,7 @@
     }
     .product-card {
       position: relative; display: flex; align-items: flex-end;
-      min-height: 21rem; min-width: 0; background: #0f0f1a; color: #fff;
+      min-height: 21rem; min-width: 0; background: #0B1026; color: #fff;
       border-radius: var(--radius); box-shadow: var(--shadow);
       transition: transform 0.3s, box-shadow 0.3s;
     }
@@ -309,7 +312,7 @@
     .feature-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
     .feature-icon {
       width: 56px; height: 56px;
-      background: rgba(201,168,76,0.1);
+      background: rgba(45,226,181,0.1);
       border-radius: 12px;
       display: flex; align-items: center; justify-content: center;
       color: var(--color-accent);
@@ -340,7 +343,7 @@
     }
     .industry-icon {
       width: 60px; height: 60px; margin: 0 auto 1rem;
-      background: rgba(201,168,76,0.1); border-radius: 50%;
+      background: rgba(45,226,181,0.1); border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
       color: var(--color-accent);
     }
@@ -366,7 +369,7 @@
     .contact-detail { display: flex; align-items: flex-start; gap: 1rem; }
     .contact-detail-icon {
       width: 40px; height: 40px; flex-shrink: 0;
-      background: rgba(201,168,76,0.15); border-radius: 8px;
+      background: rgba(45,226,181,0.15); border-radius: 8px;
       display: flex; align-items: center; justify-content: center;
       color: var(--color-accent);
     }
@@ -411,7 +414,7 @@
     .form-submit.sending { opacity: 0.7; cursor: not-allowed; }
     .form-success {
       display: none; padding: 1rem 1.25rem;
-      background: rgba(201,168,76,0.15); border: 1px solid var(--color-accent);
+      background: rgba(45,226,181,0.15); border: 1px solid var(--color-accent);
       border-radius: 8px; color: var(--color-accent);
       font-size: 0.95rem; font-weight: 500;
     }
@@ -419,9 +422,9 @@
 
     /* ── FOOTER ── */
     .footer {
-      background: #080810;
+      background: #070A1A;
       padding: 3rem 0 2rem;
-      border-top: 1px solid rgba(201,168,76,0.15);
+      border-top: 1px solid rgba(45,226,181,0.15);
     }
     .footer-inner {
       max-width: 1200px; margin: 0 auto; padding: 0 5%;
@@ -467,6 +470,15 @@
       .features-grid { grid-template-columns: 1fr; }
       .industries-grid { grid-template-columns: repeat(2, 1fr); }
     }
+
+    /* Aurora: accents on light backgrounds use violet for contrast */
+    .section:not(.section-dark) .section-eyebrow,
+    .about-value-icon, .feature-icon, .industry-icon, .contact-detail-icon { color: var(--color-violet); }
+    .section:not(.section-dark) .section-eyebrow { color: var(--color-violet); }
+    .btn-primary, .nav-cta, .form-submit { background: var(--gradient); color: #0B1026 !important; }
+    .btn-primary:hover, .nav-cta:hover, .form-submit:hover { background: var(--gradient) !important; filter: brightness(1.1); }
+    .about-image-accent { border-image: var(--gradient) 1; border-radius: 0; }
+    .product-info h3::before { background: var(--gradient); }
   </style>
 </head>
 <body>
@@ -474,7 +486,7 @@
   <!-- Header -->
   <header class="header" id="header">
     <a href="/" class="header-logo">
-      <span class="header-logo-text">KRIX<span> VENTURES</span></span>
+      <img src="/images/krix-logo-dark.png" alt="Krix Ventures" height="40">
     </a>
     <nav class="nav">
       <a href="#about">About</a>
@@ -735,7 +747,7 @@
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <span class="footer-logo-text">KRIX<span> VENTURES</span></span>
+        <img src="/images/krix-logo-dark.png" alt="Krix Ventures" class="footer-logo-img" height="44">
         <p class="footer-tagline">Premium Stainless Steel Trading</p>
       </div>
       <nav class="footer-links">
